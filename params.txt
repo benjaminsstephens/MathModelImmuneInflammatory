@@ -1,0 +1,8 @@
+4.0,1,-5.0,2.0,1,True,10
+#chi,
+#alpha,
+#Peclet number,
+#Ratio of CCL19 to CCL21,
+#total number of cells,
+#CCL21 is applied at boundary,
+#Cell motility,
